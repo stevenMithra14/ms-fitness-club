@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MS Fitness Club</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+
+    <!-- LEFT MENU -->
+    <ul class="menu-left">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="trainers.html">Trainers</a></li>
+        <li><a href="membership.html">Membership</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <!-- CENTER LOGO -->
+    <h2 class="logo-center">MS Fitness Club</h2>
+
+    <!-- RIGHT LOGIN -->
+    <div class="auth">
+        <a href="login.html">Login</a>
+        <a href="register.html" class="btn">Sign Up</a>
+    </div>
+
+</nav>
+
+<!-- HERO SECTION (FIRST) -->
+<section class="hero">
+
+    <img id="slide" src="./images/gym1.webp">
+
+    <div class="hero-text">
+        <h1>Train Like A Pro</h1>
+        <p>Bangalore's Premium Fitness Studio</p>
+        <a href="about.html" class="btn">Join Our Gym</a>
+    </div>
+
+</section>
+
+<!-- FEATURES -->
+<section class="features">
+    <h2>Why Choose MS Fitness Club</h2>
+
+    <div class="feature-box">
+        <div class="card">
+            <h3>Modern Equipment</h3>
+            <p>Top quality machines for strength & cardio workouts.</p>
+        </div>
+
+        <div class="card">
+            <h3>Expert Trainers</h3>
+            <p>Certified coaches guiding your transformation journey.</p>
+        </div>
+
+        <div class="card">
+            <h3>Personal Training</h3>
+            <p>Custom workout & diet plans for faster results.</p>
+        </div>
+    </div>
+        </div>
+
+    <div class="center-btn">
+        <a href="membership.html" class="btn">Get Membership</a>
+    </div>
+</section>
+
+<!-- LOGIN / SIGNUP SECTION -->
+
+<!-- SLIDESHOW SCRIPT -->
+<script>
+let images = [
+"./images/gym1.webp",
+"./images/gym2.webp",
+"./images/gym3.webp",
+"./images/gym4.webp"
+];
+
+let i = 0;
+
+function slider(){
+    document.getElementById("slide").src = images[i];
+    i = (i + 1) % images.length;
+}
+
+setInterval(slider,2500);
+</script>
+
+</body>
+</html>

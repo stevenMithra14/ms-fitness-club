@@ -1,0 +1,469 @@
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800;900&display=swap');
+
+:root{
+--yellow:#FFD600;
+--dark:#0a0a0a;
+--card:#151515;
+--text:#ffffff;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Montserrat',sans-serif;
+}
+
+html,body{
+width:100%;
+height:100%;
+background:#000;
+overflow-x:hidden;
+}
+
+/* NAVBAR */
+.navbar{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:20px 60px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,0.6);
+backdrop-filter:blur(10px);
+z-index:999;
+}
+
+.menu-left{
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+.menu-left a{
+color:white;
+text-decoration:none;
+font-weight:500;
+}
+
+.menu-left a:hover{color:var(--yellow);}
+
+.logo-center{
+position:absolute;
+left:50%;
+transform:translateX(-50%);
+color:var(--yellow);
+font-size:26px;
+font-weight:900;
+}
+
+.auth a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+}
+
+/* HERO FULLSCREEN */
+.hero{
+position:relative;
+width:100%;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+overflow:hidden;
+}
+
+.hero img{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+object-fit:cover;
+filter:brightness(40%);
+animation:zoom 12s infinite alternate;
+}
+
+@keyframes zoom{
+from{transform:scale(1)}
+to{transform:scale(1.1)}
+}
+
+.hero-text{
+position:relative;
+z-index:2;
+max-width:800px;
+padding:20px;
+}
+
+.hero-text h1{
+font-size:75px;
+color:var(--yellow);
+font-weight:900;
+}
+
+.hero-text p{
+font-size:24px;
+margin:15px 0;
+}
+
+/* BUTTON */
+.btn{
+background:var(--yellow);
+color:black;
+padding:14px 36px;
+border-radius:30px;
+text-decoration:none;
+font-weight:700;
+display:inline-block;
+margin-top:20px;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.1);
+background:white;
+}
+
+/* FEATURES */
+.features{
+padding:100px 60px;
+text-align:center;
+}
+
+.feature-box{
+display:flex;
+justify-content:center;
+gap:40px;
+flex-wrap:wrap;
+}
+
+.card{
+background:#1c1c1c;
+padding:40px;
+border-radius:20px;
+width:260px;
+transition:.4s;
+box-shadow:0 10px 30px rgba(0,0,0,.5);
+color:white;          /* ⭐ makes text visible */
+}
+
+.card h3{
+color:#FFD600;        /* yellow heading */
+margin-bottom:10px;
+}
+
+.card p{
+color:#ddd;           /* light grey text */
+}
+
+.card:hover{
+transform:translateY(-15px);
+background:#1f1f1f;
+}
+
+/* CTA */
+.cta .btn{
+background:black;
+color:white;
+border:2px solid black;
+}
+
+.cta .btn:hover{
+background:white;
+color:black;
+}
+
+.cta h1{font-size:42px;}
+
+/* ABOUT */
+.about-text{
+max-width:900px;
+margin:auto;
+text-align:center;
+padding:80px 20px 20px;
+line-height:1.8;
+}
+
+.gallery{
+display:flex;
+flex-wrap:wrap;
+gap:25px;
+justify-content:center;
+padding:40px;
+}
+
+.gallery img{
+width:260px;
+height:180px;
+object-fit:cover;
+border-radius:15px;
+transition:1s;
+}
+
+.gallery img:hover{
+transform:rotateY(20deg) scale(1.1);
+}
+
+/* TRAINERS */
+.trainer-cards{
+display:flex;
+gap:30px;
+justify-content:center;
+padding:80px;
+flex-wrap:wrap;
+}
+
+/* MEMBERSHIP GRID BIG CENTERED */
+.pricing-box{
+display:grid;
+grid-template-columns: repeat(2, 380px);
+justify-content:center;
+gap:30px;
+padding:80px 20px;
+}
+
+.price-card{
+background:#1c1c1c;
+padding:50px 40px;
+border-radius:25px;
+text-align:center;
+transition:.4s;
+color:white;
+width:380px;
+box-shadow:0 15px 40px rgba(0,0,0,.6);
+}
+
+.price-card h2{
+font-size:32px;
+}
+
+.price-card h3{
+font-size:34px;
+}
+
+.price-card p{
+font-size:18px;
+}
+
+
+
+.price-card:hover{transform:scale(1.1);}
+
+/* FORMS */
+.login-page{
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+background:linear-gradient(45deg,#000,#1f1f1f);
+}
+
+.login-box{
+background:#111;
+padding:40px;
+border-radius:15px;
+width:320px;
+text-align:center;
+box-shadow:0 10px 40px rgba(0,0,0,.7);
+}
+
+.login-box input{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:none;
+border-radius:6px;
+}
+
+.login-box h2{color:var(--yellow);}
+
+/* CONTACT */
+.contact{
+text-align:center;
+padding:120px 20px;
+line-height:2;
+color:white;              /* ⭐ THIS FIXES INVISIBLE TEXT */
+}
+
+.contact h2{
+color:#FFD600;
+font-size:36px;
+margin-bottom:10px;
+}
+
+.contact h3{
+color:#FFD600;
+margin-top:25px;
+}
+
+.contact p{
+color:#ddd;
+font-size:18px;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+.menu-left{display:none;}
+.hero-text h1{font-size:45px;}
+.feature-box,.pricing-box,.trainer-cards{
+flex-direction:column;
+align-items:center;
+}
+}
+
+/* INNER PAGE HEADER (for About, Trainers, Membership, Contact) */
+.page-header{
+height:40vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+url("./images/gym2.webp");
+background-size:cover;
+background-position:center;
+margin-top:80px;
+}
+
+.page-header h1{
+color:#FFD600;
+font-size:55px;
+font-weight:900;
+letter-spacing:2px;
+}
+
+.center-btn{
+text-align:center;
+margin-top:40px;
+}
+
+/* PAGE HEADER FIX FOR ALL PAGES */
+.page-header{
+margin-top:120px;
+text-align:center;
+padding:60px 20px;
+}
+
+.page-header h1{
+font-size:60px;
+color:#FFD600;
+}
+
+.about-text{
+max-width:900px;
+margin:20px auto 40px;
+padding:0 20px;
+text-align:center;
+font-size:18px;
+line-height:1.8;
+color:#ddd;
+}
+
+/* CENTER LAST MEMBERSHIP PLAN */
+.full-plan{
+grid-column: 1 / span 2;   /* takes full row */
+justify-self: center;      /* centers in middle */
+}
+
+.login-box button{
+    width:100%;
+    border:none;
+    cursor:pointer;
+}
+
+/* LOGIN PAGE COLORS UPGRADE */
+
+.login-page{
+background: radial-gradient(circle at top,#111,#000);
+}
+
+.login-box{
+background: #0f0f0f;
+padding:50px 40px;
+border-radius:20px;
+width:350px;
+text-align:center;
+box-shadow:0 0 40px rgba(255,214,0,0.15);
+border:1px solid rgba(255,214,0,0.1);
+}
+
+.login-box h2{
+color:#FFD600;
+margin-bottom:25px;
+}
+
+.login-box input{
+width:100%;
+padding:14px;
+margin:12px 0;
+border:none;
+border-radius:8px;
+background:#1f1f1f;
+color:white;
+font-size:15px;
+}
+
+.login-box input:focus{
+outline:none;
+border:1px solid #FFD600;
+}
+
+.forgot{
+text-align:right;
+margin:8px 0 18px;
+}
+
+.forgot a{
+color:#FFD600;
+font-size:14px;
+text-decoration:none;
+}
+
+.login-btn{
+width:100%;
+padding:14px;
+border:none;
+border-radius:30px;
+background:#FFD600;
+font-weight:700;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.login-btn:hover{
+background:white;
+transform:scale(1.05);
+}
+
+.new-user{
+margin-top:20px;
+color:#aaa;
+}
+
+.password-box{
+position:relative;
+margin-top:10px;
+}
+
+.password-box input{
+width:100%;
+padding:12px;
+border:none;
+border-radius:6px;
+}
+
+.toggle-eye{
+position:absolute;
+right:15px;
+top:50%;
+transform:translateY(-50%);
+cursor:pointer;
+font-size:18px;
+color:#FFD600;
+}
